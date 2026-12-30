@@ -1,0 +1,4 @@
+Vazirmatn — SIL Open Font License 1.1 (Vazirmatn-OFL.txt)
+QRCoder — MIT, Copyright (c) Raffael Herrmann
+.NET runtime and WPF — MIT, Copyright (c) .NET Foundation and Contributors
+AndroidX, Jetpack Compose, Kotlin, ZXing — Apache License 2.0
