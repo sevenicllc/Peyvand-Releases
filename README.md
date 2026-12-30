@@ -9,7 +9,7 @@
 ![اندروید](https://img.shields.io/badge/Android-10%2B-006D62)
 ![آزمایشی](https://img.shields.io/badge/status-beta-C87B32)
 
-### [⬇ دریافت برای ویندوز](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.2.2/Peyvand-Setup.exe) &nbsp;•&nbsp; [⬇ دریافت برای اندروید](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.2.2/Peyvand-Android-Test.apk)
+### [⬇ دریافت برای ویندوز](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.2.3/Peyvand-Setup.exe) &nbsp;•&nbsp; [⬇ دریافت برای اندروید](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.2.3/Peyvand-Android-Test.apk)
 
 [شروع در سه قدم](#شروع-در-سه-قدم) • [امکانات](#چه-کارهایی-می‌کند) • [امنیت](#امنیت-و-حریم-خصوصی) • [پرسش‌ها](#پرسش‌های-رایج)
 
