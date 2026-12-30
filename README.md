@@ -4,10 +4,10 @@
 
 <br><br>
 
-[![نسخه](https://img.shields.io/github/v/release/sevenicllc/Peyvand-Releases?include_prereleases&label=%D9%86%D8%B3%D8%AE%D9%87&color=006D62)](https://github.com/sevenicllc/Peyvand-Releases/releases)
+[![نسخه](https://img.shields.io/github/v/release/sevenicllc/Peyvand-Releases?include_prereleases&label=version&color=006D62)](https://github.com/sevenicllc/Peyvand-Releases/releases)
 ![ویندوز](https://img.shields.io/badge/Windows-10%20%7C%2011-006D62)
 ![اندروید](https://img.shields.io/badge/Android-10%2B-006D62)
-![آزمایشی](https://img.shields.io/badge/%D9%88%D8%B6%D8%B9%DB%8C%D8%AA-%D8%A2%D8%B2%D9%85%D8%A7%DB%8C%D8%B4%DB%8C-C87B32)
+![آزمایشی](https://img.shields.io/badge/status-beta-C87B32)
 
 ### [⬇ دریافت برای ویندوز](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.1.1/Peyvand-Setup.exe) &nbsp;•&nbsp; [⬇ دریافت برای اندروید](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.1.1/Peyvand-Android-Test.apk)
 
