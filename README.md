@@ -9,7 +9,7 @@
 ![اندروید](https://img.shields.io/badge/Android-10%2B-006D62)
 ![آزمایشی](https://img.shields.io/badge/status-beta-C87B32)
 
-### [⬇ دریافت برای ویندوز](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.2.3/Peyvand-Setup.exe) &nbsp;•&nbsp; [⬇ دریافت برای اندروید](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.2.3/Peyvand-Android-Test.apk)
+### [⬇ دریافت برای ویندوز](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.3.0/Peyvand-Setup.exe) &nbsp;•&nbsp; [⬇ دریافت برای اندروید](https://github.com/sevenicllc/Peyvand-Releases/releases/download/v0.3.0/Peyvand-Android-Test.apk)
 
 [شروع در سه قدم](#شروع-در-سه-قدم) • [امکانات](#چه-کارهایی-می‌کند) • [امنیت](#امنیت-و-حریم-خصوصی) • [پرسش‌ها](#پرسش‌های-رایج)
 
@@ -74,7 +74,12 @@
 
 <details>
 <summary><b>اینترنت مصرف می‌شود؟</b></summary>
-<br>نه. فایل در شبکهٔ محلی خودتان جابه‌جا می‌شود. اگر مودم ندارید، هات‌اسپات گوشی را روشن کنید و رایانه را به آن وصل کنید.
+<br>برای انتقال فایل نه. فایل در شبکهٔ محلی خودتان جابه‌جا می‌شود. پیوند فقط برای خبر دادن و گرفتن نسخهٔ تازهٔ خودش به گیت‌هاب وصل می‌شود. اگر مودم ندارید، هات‌اسپات گوشی را روشن کنید و رایانه را به آن وصل کنید.
+</details>
+
+<details>
+<summary><b>چطور به‌روزرسانی کنم؟</b></summary>
+<br>از نسخهٔ ۰٫۳٫۰ به بعد، پیوند نسخهٔ تازه را خودش خبر می‌دهد و با یک دکمه نصب می‌کند. اگر نسخهٔ قدیمی‌تری دارید، این نسخه را یک بار دستی روی آن نصب کنید؛ دستگاه‌ها و سوابق می‌مانند.
 </details>
 
 <details>
